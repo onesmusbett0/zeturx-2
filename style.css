@@ -1,0 +1,143 @@
+:root{
+    --bg:#191919;
+    --primary: #fff;
+    --lime:#3EFF04;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    background-color: var(--bg);
+    color: var(--primary);
+    position: relative;
+    font-family: "Chivo", sans-serif;
+    padding: 0 100px;
+}
+nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background-color: var(--bg);
+    height: 117px;
+    width: 100%;
+    margin: 0;
+
+}
+nav div{
+    display: flex;
+    gap: 109px;
+
+}
+nav div a{
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 24px;
+}
+button{
+    background-color: var(--lime);
+    border: none;
+    width: 250px;
+    height: 59px;
+    border-radius: 38px;
+    font-size: 24px;
+}
+
+nav span{
+    color: var(--lime);
+}
+
+/* Main */
+main{
+    position: relative;
+}
+.hero{
+    position: relative;
+    overflow: hidden;
+    min-height: calc(100dvh - 117px);
+    z-index: 0;
+}
+#background{
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+main #rectangle1{
+    position: absolute;
+    z-index: 0;
+    top: -250px;
+    left: 400px;
+    background-color: var(--lime);
+    width: 481px;
+    height: 1530px;
+    transform: rotate(26.69deg);
+    
+}
+main #rectangle2{
+    position: absolute;
+    z-index: 0;
+    background-color: var(--lime);
+    opacity: 0.3;
+    width: 143px;
+    height: 1530px;
+    top: -200px;
+    left: 1200px;
+    transform: rotate(26.69deg);
+}
+main #header{
+    font-size: 350px;
+    width: 100%;
+    font-weight: 900;
+}
+main #hero-img{
+    object-fit: contain;
+    width: 1378px;
+    height: 949px;
+    position:absolute;
+    top: 0px;
+    left: 150px;
+}
+main #card-1{
+    background-color: #202020;
+    width: 384px;
+    height: 241px;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 0 0 0 40px;
+    position: absolute;
+    bottom: 10px;
+}
+main #card-1 h1{
+    color: var(--lime);
+    font-weight: 900;
+    font-size: 40px;
+}
+main #card-1 p, #card-2 p{
+    font-size: 14px;
+}
+main #card-2{
+    position: absolute;
+    right: 200px;
+    bottom: 15px;
+}
+main #card-2 button{
+    margin: 40px 0;
+}
+main #card-2 h1{
+    color: var(--primary);
+    font-weight: 900;
+    font-size: 40px;
+}
